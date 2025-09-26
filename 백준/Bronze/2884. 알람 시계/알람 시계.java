@@ -13,8 +13,6 @@ public class Main {
 		
 		if (answer < 0) {
 			System.out.println(23 + " " + (60 - Math.abs(answer) % 60));
-		} else if (answer == 0) {
-			System.out.println(0 + " " + 0);
 		} else {
 			System.out.println(answer / 60 + " " + answer % 60);
 		}
